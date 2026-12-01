@@ -2,6 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: pillContainer
@@ -34,7 +35,7 @@ Item {
         anchors.centerIn: parent
         spacing: Theme.spacingXS
 
-        DankIcon {
+        DIcon {
             id: vIcon
             name: pillContainer._displayIcon
             size: Theme.iconSize
